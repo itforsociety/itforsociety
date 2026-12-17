@@ -2,19 +2,22 @@
 <html lang="en">
 <head id="head">
   <meta charset="utf-8">
-  <title>IT for Society</title>
-  <meta name="title" content="IT for Society"> 
+  <title>IT for Society | Tech for good stories and apps</title>
+  <meta name="title" content="IT for Society | Tech for good stories and apps"> 
   <meta name="description" content="IT for Society uses technology for positive impact on society (tech for good). How we can use Information Technology for good"/>
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="IT for Society" />
+  <meta property="og:title" content="IT for Society | Tech for good stories and apps" />
   <meta property="og:description" content="Use technology for positive impact on society" />
-  <meta name="image" property="og:image" content="/assets/IT for society cover.png" />
+  <meta name="image" property="og:image" content="https://itforsociety.com/assets/IT for society cover.jpg" />
+  <meta property="og:url" content="https://itforsociety.com/" />
+  <meta property="og:site_name" content="IT for Society" />
+  <meta property="og:locale" content="en_US" />
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="IT for Society" />
+  <meta name="twitter:title" content="IT for Society | Tech for good stories and apps" />
   <meta name="twitter:description" content="Use technology for positive impact on society (tech for good)" />
-  <meta name="twitter:image" content="/assets/IT for society cover.png" />
+  <meta name="twitter:image" content="https://itforsociety.com/assets/IT for society cover.jpg" />
   
   <base href="/">
   <!-- GitHub Pages SPA redirect recovery. 404.html stores the deep link, then this restores it before Angular boots. -->
@@ -42,6 +45,43 @@
     gtag('js', new Date());
 
     gtag('config', 'UA-235394814-1');
+  </script>
+  <!-- Structured data: tells search engines the site and organisation name "IT for Society" and links the official profiles. -->
+  <script type="application/ld+json" id="seo-jsonld">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://itforsociety.com/#organization",
+        "name": "IT for Society",
+        "alternateName": ["ITforSociety", "IT for Society Zagreb"],
+        "url": "https://itforsociety.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://itforsociety.com/assets/logo-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "email": "contact@itforsociety.com",
+        "sameAs": [
+          "https://www.facebook.com/ITforSociety",
+          "https://www.youtube.com/@itforsocietyorg",
+          "https://bsky.app/profile/itforsociety.bsky.social",
+          "https://github.com/itforsociety"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://itforsociety.com/#website",
+        "name": "IT for Society",
+        "alternateName": "ITforSociety",
+        "url": "https://itforsociety.com/",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://itforsociety.com/#organization" }
+      }
+    ]
+  }
   </script>
 </head>
 <body class="mat-typography">
