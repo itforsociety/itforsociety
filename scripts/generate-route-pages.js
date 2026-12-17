@@ -48,6 +48,11 @@ const routes = [
     description: 'Contact IT for Society about apps for good, UX/UI design, brand design or tech for good stories.',
     type: 'website', image: COVER,
   }],
+  ['about', '/about/', {
+    title: 'About | IT for Society',
+    description: 'About IT for Society, a tech-for-good initiative founded by Matej Bulić in Zagreb, Croatia: tech-for-good stories, the SDGs and privacy-first apps.',
+    type: 'website', image: COVER,
+  }],
   ['privacy', '/privacy/', {
     title: 'Privacy Policy | IT for Society',
     description: 'Privacy policy of the IT for Society website (itforsociety.com).',

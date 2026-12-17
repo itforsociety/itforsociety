@@ -69,3 +69,42 @@
 
 }
     
+/* SEO intro: visible h1 + short description under the first hero slogan */
+.home-intro-wrap{
+  padding: 0 16px;
+}
+.home-intro{
+  max-width: 680px;
+  margin: 36px auto 48px;
+  text-align: center;
+}
+.home-intro-title{
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: 1px;
+  margin: 0 0 14px;
+}
+.home-intro-text{
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.7;
+  letter-spacing: 0.3px;
+  margin: 0;
+}
+.home-intro-text a{
+  color: #63BB7F;
+  text-decoration: underline;
+}
+
+@media (max-width:500px){
+  .home-intro{
+    margin: 28px auto 36px;
+  }
+  .home-intro-title{
+    font-size: 22px;
+  }
+  .home-intro-text{
+    font-size: 15px;
+  }
+}

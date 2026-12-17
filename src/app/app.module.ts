@@ -30,6 +30,7 @@ import { QuoteComponent } from './quote/quote.component';
 import { ProductsComponent } from './products/products.component';
 import { PrivacyComponent } from './privacy/privacy.component';
 import { PopupComponent } from './popup/popup.component';
+import { AboutComponent } from './about/about.component';
 
 
 const routes: Routes = [
@@ -60,6 +61,10 @@ const routes: Routes = [
   {
     path: 'privacy',
     component: PrivacyComponent
+  },
+  {
+    path: 'about',
+    component: AboutComponent
   },
   {
     path: 'story/:story_id/:story_tag',
@@ -102,7 +107,8 @@ const routes: Routes = [
     QuoteComponent,
     ProductsComponent,
     PrivacyComponent,
-    PopupComponent
+    PopupComponent,
+    AboutComponent
   ],
   imports: [
     BrowserModule,

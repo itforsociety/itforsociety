@@ -1,0 +1,51 @@
+.about-card{
+    border-radius: 0 !important;
+}
+.about{
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 16px 56px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+.about-title{
+    font-size: 34px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    margin: 0 0 18px;
+    color: #63BB7F;
+}
+.about-lead{
+    font-size: 18px;
+    font-weight: 300;
+}
+.about-h2{
+    font-size: 22px;
+    font-weight: 500;
+    margin: 32px 0 8px;
+}
+.about a{
+    color: #63BB7F;
+    text-decoration: underline;
+}
+.about-social{
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+}
+
+@media (max-width: 500px){
+    .about{
+        padding: 24px 8px 40px;
+        font-size: 15px;
+    }
+    .about-title{
+        font-size: 28px;
+    }
+    .about-lead{
+        font-size: 16px;
+    }
+}
