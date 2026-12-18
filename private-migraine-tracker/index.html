@@ -40,29 +40,85 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Private Migraine Tracker",
-  "applicationCategory": "HealthApplication",
-  "operatingSystem": "Android",
-  "inLanguage": ["en", "de", "hr", "es"],
-  "description": "A one-tap, fully offline migraine diary. No account, no internet permission, no subscription. Optional one-time unlock for full history, reports, CSV, tags and the home screen widget.",
-  "url": "https://itforsociety.com/private-migraine-tracker/",
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.itforsociety.private_migraine_tracker",
-  "installUrl": "https://play.google.com/store/apps/details?id=com.itforsociety.private_migraine_tracker",
-  "isAccessibleForFree": true,
-  "author": {
-    "@type": "Organization",
-    "name": "IT for Society",
-    "url": "https://itforsociety.com/"
-  },
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "EUR",
-    "availability": "https://schema.org/InStock",
-    "description": "Free to install on Google Play. Optional lifetime unlock; the price is shown in the store and varies by country and tax."
-  },
-  "privacyPolicy": "https://itforsociety.com/private-migraine-tracker/privacy/"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://itforsociety.com/private-migraine-tracker/#app",
+      "name": "Private Migraine Tracker",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "Android",
+      "inLanguage": ["en", "de", "hr", "es"],
+      "description": "A one-tap, fully offline migraine diary. No account, no internet permission, no subscription. Optional one-time unlock for full history, reports, CSV, tags and the home screen widget.",
+      "url": "https://itforsociety.com/private-migraine-tracker/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.itforsociety.private_migraine_tracker",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.itforsociety.private_migraine_tracker",
+      "isAccessibleForFree": true,
+      "author": {
+        "@type": "Organization",
+        "name": "IT for Society",
+        "url": "https://itforsociety.com/"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free download",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock",
+          "url": "https://play.google.com/store/apps/details?id=com.itforsociety.private_migraine_tracker",
+          "description": "Free to install on Google Play: unlimited logging, last 7 days of history, a 7-day doctor report (PDF), full backup and app lock."
+        },
+        {
+          "@type": "Offer",
+          "name": "Lifetime unlock (one-time purchase)",
+          "availability": "https://schema.org/InStock",
+          "url": "https://play.google.com/store/apps/details?id=com.itforsociety.private_migraine_tracker",
+          "description": "Optional one-time purchase, no subscription: full history, any-range reports, CSV export, calendar heatmap, home screen widget and custom tags. Google Play shows the local price."
+        }
+      ],
+      "privacyPolicy": "https://itforsociety.com/private-migraine-tracker/privacy/"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://itforsociety.com/private-migraine-tracker/#faq",
+      "inLanguage": "en",
+      "about": { "@id": "https://itforsociety.com/private-migraine-tracker/#app" },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Private Migraine Tracker need an internet connection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It is fully offline and has no internet permission."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an account to use it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. There is no account, no ads and no tracking."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is my migraine diary stored?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your data stays on your phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The app is free to download, and full history, any-range reports, CSV export, the calendar heatmap, the home screen widget and custom tags are unlocked with a one-time purchase. Google Play shows the local price."
+          }
+        }
+      ]
+    }
+  ]
 }
 </script>
 <style>
@@ -134,6 +190,7 @@
 </ul>
 <a class="cta" href="https://play.google.com/store/apps/details?id=com.itforsociety.private_migraine_tracker&amp;referrer=utm_source%3Dproduct_page%26utm_medium%3Dwebsite%26utm_campaign%3Dinbound_2026q4&amp;hl=hr">Preuzmi na Google Playu</a>
 <p><a href="/private-migraine-tracker/migraine-diary-for-doctor-appointment/">Povezani vodič (na engleskom): Dnevnik migrene za pregled kod liječnika</a></p>
+<p><a href="/private-migraine-tracker/dnevnik-migrene/">Vodič: Dnevnik migrene – što zapisivati i kako se pripremiti za pregled</a></p>
 <p class="small">Private Migraine Tracker je osobni dnevnik i ne pruža medicinski savjet, dijagnozu ni liječenje. <a href="/private-migraine-tracker/privacy/#hr">Pravila privatnosti</a> · Kontakt: <a href="mailto:info@itforsociety.com">info@itforsociety.com</a> · IT for Society, Zagreb</p>
 </section>
 
