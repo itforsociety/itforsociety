@@ -122,25 +122,47 @@
 }
 </script>
 <style>
- body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:760px;margin:0 auto;padding:24px 18px 64px;line-height:1.6;color:#e8e8e8;background:#000}
- h1{font-size:1.8rem;margin-bottom:.2rem} h2{margin-top:2.5rem;border-top:1px solid #333;padding-top:1.5rem}
- a{color:#8ab4f8} nav a{margin-right:1rem} .cta{display:inline-block;margin:1rem 0;padding:.7rem 1.2rem;border:1px solid #8ab4f8;border-radius:8px;text-decoration:none}
- .small{color:#999;font-size:.9rem} .tag{color:#999;margin:.2rem 0 1.2rem}
+ :root{--bg:#000;--card:#0e1015;--line:#262b36;--line2:#333;--text:#e8e8e8;--muted:#999;--acc:#8ab4f8;--accbg:#0d1626;--accline:#2b3b57}
+ *{box-sizing:border-box}
+ body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:760px;margin:0 auto;padding:20px 18px 64px;line-height:1.65;color:var(--text);background:var(--bg)}
+ h1{font-size:1.95rem;margin:.9rem 0 .25rem;line-height:1.2}
+ h2{margin-top:1.75rem;border-top:1px solid var(--line2);padding-top:1.35rem;font-size:1.35rem}
+ .js-lang section[data-lang-section] h2{margin-top:1.25rem}
+ a{color:var(--acc)}
+ .topbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.75rem 1rem;padding-bottom:.9rem;border-bottom:1px solid var(--line)}
+ .site-back{color:var(--muted);text-decoration:none;font-size:.92rem}
+ .site-back:hover,.site-back:focus{color:var(--acc)}
+ .lang-switch{display:inline-flex;flex-wrap:wrap;gap:.35rem;align-items:center}
+ .lang-switch a{display:inline-block;padding:.28rem .68rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--muted);text-decoration:none;font-size:.84rem;font-weight:500;transition:border-color .15s,color .15s,background .15s}
+ .lang-switch a:hover,.lang-switch a:focus-visible{color:var(--text);border-color:var(--acc)}
+ .lang-switch a.active,.lang-switch a[aria-current="true"]{color:var(--acc);border-color:var(--accline);background:var(--accbg);font-weight:600}
+ .play-badge{display:inline-flex;align-items:center;margin:1.1rem 0 .85rem;border-radius:8px;line-height:0;transition:opacity .15s ease,transform .15s ease}
+ .play-badge:hover,.play-badge:focus-visible{opacity:.9;transform:translateY(-1px)}
+ .play-badge:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+ .play-badge img{display:block;height:56px;width:auto}
+ .small{color:var(--muted);font-size:.9rem}
+ .tag{color:var(--muted);margin:.2rem 0 .6rem;font-size:1.02rem}
+ .js-lang section[data-lang-section]{display:none}
+ .js-lang section[data-lang-section].active{display:block;scroll-margin-top:200px}
 </style>
+<script>document.documentElement.classList.add('js-lang');</script>
 </head>
 <body>
 <header>
-<h1>Private Migraine Tracker</h1>
-<p class="tag">One tap. Dark. Pay once. Fully offline.</p>
-<nav>
-<a href="#en" lang="en">English</a>
-<a href="#de" lang="de">Deutsch</a>
-<a href="#hr" lang="hr">Hrvatski</a>
-<a href="#es" lang="es">Español</a>
+<div class="topbar">
+<a class="site-back" href="/">&larr; IT for Society</a>
+<nav class="lang-switch" aria-label="Language">
+<a href="#en" data-lang="en" lang="en" aria-current="true" class="active">English</a>
+<a href="#de" data-lang="de" lang="de">Deutsch</a>
+<a href="#hr" data-lang="hr" lang="hr">Hrvatski</a>
+<a href="#es" data-lang="es" lang="es">Español</a>
 </nav>
+</div>
+<h1>Private Migraine Tracker</h1>
+<p class="tag" id="pmt-tag">One tap. Dark. Pay once. Fully offline.</p>
 </header>
 
-<section id="en" lang="en">
+<section id="en" lang="en" data-lang-section="en" class="active">
 <h2>An offline migraine diary you can use in one tap</h2>
 <p>When a migraine hits, you shouldn't have to fill in a form. The app shows one big button on a black screen. Tap when it starts, tap when it ends. Add pain, aura, medication and notes later, or never.</p>
 <ul>
@@ -152,12 +174,13 @@
 <li>Pay once to unlock full history, any-range reports, CSV export, calendar heatmap, home screen widget and custom tags. No subscription. Google Play shows the local price</li>
 <li>English, Deutsch, Hrvatski, Español. Android only for now</li>
 </ul>
-<a class="cta" href="https://play.google.com/store/apps/details?id=com.itforsociety.private_migraine_tracker&amp;referrer=utm_source%3Dproduct_page%26utm_medium%3Dwebsite%26utm_campaign%3Dinbound_2026q4">Get it on Google Play</a>
+<a class="play-badge" href="https://play.google.com/store/apps/details?id=com.itforsociety.private_migraine_tracker&amp;referrer=utm_source%3Dproduct_page%26utm_medium%3Dwebsite%26utm_campaign%3Dinbound_2026q4" rel="noopener"><img src="/private-migraine-tracker/badges/google-play-en.png" alt="Get it on Google Play" width="188" height="56"></a>
 <p><a href="/private-migraine-tracker/migraine-diary-for-doctor-appointment/">Guide: Migraine diary for your doctor appointment – what to write down</a></p>
+<p><a href="/private-migraine-tracker/offline-migraine-tracker-no-account/">Guide: Offline migraine tracker with no account – what to look for</a></p>
 <p class="small">Private Migraine Tracker is a personal log. It does not provide medical advice, diagnosis or treatment. <a href="/private-migraine-tracker/privacy/">Privacy policy</a> · Contact: <a href="mailto:info@itforsociety.com">info@itforsociety.com</a> · IT for Society, Zagreb</p>
 </section>
 
-<section id="de" lang="de">
+<section id="de" lang="de" data-lang-section="de">
 <h2>Migränetagebuch offline: erfassen mit einem Tipp</h2>
 <p>Wenn die Migräne kommt, willst du kein Formular ausfüllen. Die App zeigt einen großen Knopf auf schwarzem Bildschirm. Tippen, wenn es anfängt, tippen, wenn es aufhört. Schmerzstärke, Aura, Medikamente und Notizen kannst du später ergänzen – oder nie.</p>
 <ul>
@@ -169,14 +192,14 @@
 <li>Einmal zahlen: ganzer Verlauf, Berichte für jeden Zeitraum, CSV-Export, Kalender-Heatmap, Startbildschirm-Widget und eigene Tags. Kein Abo. Den Preis zeigt Google Play lokal an</li>
 <li>Deutsch, English, Hrvatski, Español. Vorerst nur für Android</li>
 </ul>
-<a class="cta" href="https://play.google.com/store/apps/details?id=com.itforsociety.private_migraine_tracker&amp;referrer=utm_source%3Dproduct_page%26utm_medium%3Dwebsite%26utm_campaign%3Dinbound_2026q4&amp;hl=de">Jetzt bei Google Play</a>
+<a class="play-badge" href="https://play.google.com/store/apps/details?id=com.itforsociety.private_migraine_tracker&amp;referrer=utm_source%3Dproduct_page%26utm_medium%3Dwebsite%26utm_campaign%3Dinbound_2026q4&amp;hl=de" rel="noopener"><img src="/private-migraine-tracker/badges/google-play-de.png" alt="Jetzt bei Google Play" width="188" height="56"></a>
 <p><a href="/private-migraine-tracker/migraine-diary-for-doctor-appointment/">Verwandter Leitfaden (auf Englisch): Migränetagebuch für den Arzttermin</a></p>
 <p><a href="/private-migraine-tracker/migraenetagebuch-vorlage.pdf">Migränetagebuch zum Ausdrucken (PDF)</a></p>
 <p><a href="/private-migraine-tracker/migraenetagebuch-ohne-anmeldung/">Leitfaden: Migränetagebuch ohne Anmeldung – was reingehört und worauf Sie bei einer App achten sollten</a></p>
 <p class="small">Private Migraine Tracker ist ein persönliches Tagebuch und bietet keine medizinische Beratung, Diagnose oder Behandlung. <a href="/private-migraine-tracker/privacy/#de">Datenschutz</a> · Kontakt: <a href="mailto:info@itforsociety.com">info@itforsociety.com</a> · IT for Society, Zagreb</p>
 </section>
 
-<section id="hr" lang="hr">
+<section id="hr" lang="hr" data-lang-section="hr">
 <h2>Offline dnevnik migrene – jedan dodir</h2>
 <p>Kad migrena krene, ne bi trebao ispunjavati obrazac. Aplikacija prikazuje jedan veliki gumb na crnom zaslonu. Dodirni kad počne, dodirni kad završi. Jačinu boli, auru, lijekove i bilješke dodaj kasnije – ili nikad.</p>
 <ul>
@@ -188,13 +211,13 @@
 <li>Plati jednom: cijela povijest, izvješća za bilo koje razdoblje, CSV izvoz, kalendarska toplinska karta, widget na početnom zaslonu i vlastite oznake. Bez pretplate. Cijenu (s porezom) pokazuje Google Play</li>
 <li>Hrvatski, English, Deutsch, Español. Za sada samo Android</li>
 </ul>
-<a class="cta" href="https://play.google.com/store/apps/details?id=com.itforsociety.private_migraine_tracker&amp;referrer=utm_source%3Dproduct_page%26utm_medium%3Dwebsite%26utm_campaign%3Dinbound_2026q4&amp;hl=hr">Preuzmi na Google Playu</a>
+<a class="play-badge" href="https://play.google.com/store/apps/details?id=com.itforsociety.private_migraine_tracker&amp;referrer=utm_source%3Dproduct_page%26utm_medium%3Dwebsite%26utm_campaign%3Dinbound_2026q4&amp;hl=hr" rel="noopener"><img src="/private-migraine-tracker/badges/google-play-hr.png" alt="Preuzmi na Google Playu" width="188" height="56"></a>
 <p><a href="/private-migraine-tracker/migraine-diary-for-doctor-appointment/">Povezani vodič (na engleskom): Dnevnik migrene za pregled kod liječnika</a></p>
 <p><a href="/private-migraine-tracker/dnevnik-migrene/">Vodič: Dnevnik migrene – što zapisivati i kako se pripremiti za pregled</a></p>
 <p class="small">Private Migraine Tracker je osobni dnevnik i ne pruža medicinski savjet, dijagnozu ni liječenje. <a href="/private-migraine-tracker/privacy/#hr">Pravila privatnosti</a> · Kontakt: <a href="mailto:info@itforsociety.com">info@itforsociety.com</a> · IT for Society, Zagreb</p>
 </section>
 
-<section id="es" lang="es">
+<section id="es" lang="es" data-lang-section="es">
 <h2>Diario de migraña offline, con un solo toque</h2>
 <p>Cuando llega una migraña, no deberías tener que rellenar un formulario. La app te muestra un solo botón grande sobre una pantalla negra. Toca cuando empieza y toca cuando termina. Añade el dolor, el aura, la medicación y notas más tarde, o nunca.</p>
 <ul>
@@ -206,9 +229,73 @@
 <li>Paga una vez: historial completo, informes de cualquier período, exportación CSV, mapa de calor, widget de inicio y etiquetas personalizadas. Sin suscripción. El precio lo muestra Google Play en tu país</li>
 <li>Español, English, Deutsch, Hrvatski. De momento solo para Android</li>
 </ul>
-<a class="cta" href="https://play.google.com/store/apps/details?id=com.itforsociety.private_migraine_tracker&amp;referrer=utm_source%3Dproduct_page%26utm_medium%3Dwebsite%26utm_campaign%3Dinbound_2026q4&amp;hl=es">Disponible en Google Play</a>
+<a class="play-badge" href="https://play.google.com/store/apps/details?id=com.itforsociety.private_migraine_tracker&amp;referrer=utm_source%3Dproduct_page%26utm_medium%3Dwebsite%26utm_campaign%3Dinbound_2026q4&amp;hl=es" rel="noopener"><img src="/private-migraine-tracker/badges/google-play-es.png" alt="Disponible en Google Play" width="188" height="56"></a>
 <p><a href="/private-migraine-tracker/migraine-diary-for-doctor-appointment/">Guía relacionada (en inglés): Diario de migraña para la cita médica</a></p>
 <p class="small">Private Migraine Tracker es un diario personal y no ofrece consejo médico, diagnóstico ni tratamiento. <a href="/private-migraine-tracker/privacy/">Política de privacidad</a> (EN/DE/HR) · Contacto: <a href="mailto:info@itforsociety.com">info@itforsociety.com</a> · IT for Society, Zagreb</p>
 </section>
+
+<script>
+(function(){
+  var langs = ['en','de','hr','es'];
+  var tags = {
+    en: 'One tap. Dark. Pay once. Fully offline.',
+    de: 'Ein Tipp. Dunkel. Einmal zahlen. Komplett offline.',
+    hr: 'Jedan dodir. Tamno. Plati jednom. Potpuno offline.',
+    es: 'Un toque. Oscuro. Paga una vez. Totalmente offline.'
+  };
+  var buttons = document.querySelectorAll('.lang-switch a[data-lang]');
+  var sections = document.querySelectorAll('section[data-lang-section]');
+  var tagEl = document.getElementById('pmt-tag');
+
+  function setLang(lang, updateUrl) {
+    if (langs.indexOf(lang) === -1) lang = 'en';
+    sections.forEach(function(s){
+      s.classList.toggle('active', s.getAttribute('data-lang-section') === lang);
+    });
+    buttons.forEach(function(b){
+      var isAct = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('active', isAct);
+      if (isAct) b.setAttribute('aria-current', 'true');
+      else b.removeAttribute('aria-current');
+    });
+    if (tagEl && tags[lang]) tagEl.textContent = tags[lang];
+    document.documentElement.lang = lang;
+    try { localStorage.setItem('pmt_lang', lang); } catch(e) {}
+    if (updateUrl && history.replaceState) {
+      history.replaceState(null, '', '#' + lang);
+    }
+  }
+
+  function detectLang() {
+    var params = new URLSearchParams(window.location.search);
+    var q = (params.get('lang') || '').toLowerCase();
+    if (langs.indexOf(q) !== -1) return q;
+    var h = (window.location.hash || '').replace(/^#/, '').toLowerCase();
+    if (langs.indexOf(h) !== -1) return h;
+    try {
+      var saved = (localStorage.getItem('pmt_lang') || '').toLowerCase();
+      if (langs.indexOf(saved) !== -1) return saved;
+    } catch(e) {}
+    return 'en';
+  }
+
+  buttons.forEach(function(b){
+    b.addEventListener('click', function(e){
+      e.preventDefault();
+      setLang(b.getAttribute('data-lang'), true);
+    });
+  });
+
+  window.addEventListener('hashchange', function(){
+    var h = (window.location.hash || '').replace(/^#/, '').toLowerCase();
+    if (langs.indexOf(h) !== -1) setLang(h, false);
+  });
+
+  setLang(detectLang(), false);
+  if (window.location.hash && langs.indexOf(window.location.hash.replace(/^#/, '').toLowerCase()) !== -1) {
+    window.addEventListener('load', function(){ window.scrollTo(0, 0); }); setTimeout(function(){ window.scrollTo(0, 0); }, 0);
+  }
+})();
+</script>
 </body>
 </html>
