@@ -23,6 +23,28 @@
 }
 
 
+@media (max-width: 720px){
+  .logoHeader{
+    width: 100px;
+  }
+  .example-margin{
+    width: auto;
+  }
+  ::ng-deep #header{
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 56px;
+    padding: 6px 10px;
+    row-gap: 2px;
+  }
+  ::ng-deep #header .mat-button{
+    padding: 0 8px;
+    min-width: auto;
+    line-height: 32px;
+    font-size: 13px;
+  }
+}
+
 @media (max-width:500px){
 
   #matButton1{
